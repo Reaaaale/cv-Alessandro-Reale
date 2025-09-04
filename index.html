@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alessandro Reale – CV</title>
+  <style>
+    :root{
+      --bg:#fdfdfd;
+      --text:#1a1a1a;
+      --muted:#4b4b4b;
+      --line:#d1d1d1;
+      --accent:#111827;       /* nero professionale */
+      --accent-light:#374151; /* grigio scuro */
+      --highlight:#d97706;    /* giallo ocra */
+      --highlight-soft:#fef3c7;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:400 11pt/1.45 "Inter", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;}
+
+    .page{max-width:1056px;margin:48px auto; padding:0 24px;}
+
+    /* ===== Header (screen) ===== */
+    header{display:flex;align-items:flex-end;gap:24px;border-bottom:4px solid var(--highlight);padding-bottom:16px;margin-bottom:28px;background:var(--accent);color:#fff;padding:20px;border-radius:12px}
+    .name{font-size:28pt;letter-spacing:0.5px;font-weight:800;color:var(--highlight)}
+    .title{font-size:12pt;color:#f9fafb;margin-top:6px}
+
+    .grid{display:grid;grid-template-columns:300px 1fr;gap:28px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+    .side{border-right:2px solid var(--line);padding-right:24px}
+    @media (max-width:900px){.side{border-right:none;border-bottom:2px solid var(--line);padding-bottom:16px;margin-bottom:16px}}
+
+    h2{font-size:11pt;text-transform:uppercase;letter-spacing:1.4px;color:var(--accent);margin:20px 0 12px;border-left:6px solid var(--highlight);padding-left:8px}
+    h3{font-size:11pt;margin:0 0 6px;color:var(--accent-light)}
+    p{margin:0 0 8px;color:var(--text)}
+    .muted{color:var(--muted)}
+    .chip{display:inline-block;background:var(--highlight-soft);color:var(--accent);padding:4px 8px;border-radius:10px;margin:4px 6px 4px 0;font-size:9.5pt;font-weight:600}
+
+    .section{margin:18px 0 22px}
+
+    ul{margin:6px 0 12px 18px;padding:0}
+    li{margin:4px 0}
+
+    .block{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+    .block + .block{margin-top:14px}
+    .block h3{font-weight:700;color:var(--accent)}
+    .meta{display:flex;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:10pt;margin-bottom:6px}
+    .meta span{background:var(--highlight-soft);border-radius:6px;padding:2px 8px}
+    .link{color:var(--accent);font-weight:600;text-decoration:none}
+    .link:hover{color:var(--highlight)}
+
+    .facts{display:flex;flex-wrap:wrap;gap:10px;margin-left:auto}
+    .facts a, .facts span{font-size:10.5pt;color:var(--accent);text-decoration:none;background:#fff;border:2px solid var(--highlight);padding:6px 10px;border-radius:999px;box-shadow:0 1px 2px rgba(0,0,0,0.05);font-weight:600}
+    .facts a:hover{background:var(--highlight);color:#000}
+
+    /* ===== Print styles (A4) ===== */
+    @page{size:A4;margin:18mm}
+    @media print{
+      
+      html{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+
+      body{background:#fff}
+      .page{max-width:unset;margin:0;padding:0}
+
+      
+      header{background:#ffffff !important; color:var(--accent) !important; border:0; padding:0; border-bottom:2px solid var(--accent); border-radius:0; align-items:flex-start}
+      header:before{content:""; display:block; width:100%; height:6px; background:var(--highlight); margin-bottom:8px}
+      .name{color:var(--accent) !important; font-size:26pt}
+      .title{color:#000 !important}
+
+      
+      .side{border-right:1px solid #bbb}
+
+     
+      .block{box-shadow:none; background:#fff}
+      .chip{background:#fff; border:1px solid var(--highlight); color:#000; font-weight:600}
+      .meta span{background:#fff; border:1px solid #bbb}
+      .facts a, .facts span{background:#fff; border:1px solid #bbb; color:#000; box-shadow:none}
+
+    
+      .section, .block{break-inside:avoid; page-break-inside:avoid}
+      h2{break-after:avoid}
+
+      
+      a.link{color:#000; text-decoration:underline}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <div class="name">Alessandro Reale</div>
+        <div class="title">AI & Embedded Systems Engineer</div>
+      </div>
+      <div class="facts">
+        <span>Quartu Sant’Elena (CA)</span>
+        <a href="mailto:alucda08@gmail.com">alucda08@gmail.com</a>
+        <span>388 465 1967</span>
+        <a class="link" href="https://github.com/Reaaaale" target="_blank" rel="noreferrer">github.com/Reaaaale</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <aside class="side">
+        <section class="section">
+          <h2>Profile</h2>
+          <p>Engineer with a Biomedical and Electronic background, building AI for edge devices and real-time signal processing. Hands-on with embedded systems, biosensors, and ML for wearables and IoT.</p>
+        </section>
+
+        <section class="section">
+          <h2>Skills</h2>
+          <h3>Programming</h3>
+          <p>
+            <span class="chip">Python</span>
+            <span class="chip">C/C++</span>
+            <span class="chip">MATLAB</span>
+          </p>
+          <h3>AI & ML</h3>
+          <p>
+            <span class="chip">PyTorch</span>
+            <span class="chip">Lava-DL</span>
+            <span class="chip">Flask</span>
+            <span class="chip">OpenCV</span>
+            <span class="chip">MediaPipe</span>
+          </p>
+          <h3>Embedded</h3>
+          <p>
+            <span class="chip">ESP32</span>
+            <span class="chip">Arduino</span>
+            <span class="chip">SPI</span>
+            <span class="chip">ADS1299</span>
+            <span class="chip">PCB Design (KLayout)</span>
+          </p>
+          <h3>Signal Processing</h3>
+          <p>
+            <span class="chip">EMG/EEG acquisition</span>
+            <span class="chip">Filtering</span>
+            <span class="chip">Feature extraction</span>
+          </p>
+          <h3>Tools</h3>
+          <p>
+            <span class="chip">Git</span>
+            <span class="chip">Linux</span>
+            <span class="chip">Oscilloscope</span>
+            <span class="chip">Impedance meter</span>
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Extra</h2>
+          <p>Certified swimming instructor; Water polo player (A1 – Promogest Quartu). Music and guitar.</p>
+        </section>
+      </aside>
+
+      <main>
+        <section class="section">
+          <h2>Experience</h2>
+
+          <div class="block">
+            <h3>Research Fellow · Università di Cagliari</h3>
+            <div class="meta">
+              <span>2024 – Present</span>
+              <span>EdgeAI · HORIZON H2TRAIN · METBIOTEL</span>
+            </div>
+            <ul>
+              <li>Designed architecture-aware lightweight neural networks for edge devices (low power, low latency).</li>
+              <li>Integrated AI pipelines into wearable/IoT systems for telemedicine and digital health.</li>
+              <li>Worked across data acquisition, embedded deployment, and real-time inference.</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h3>Teaching Tutor · Biosensors Course, Università di Cagliari</h3>
+            <div class="meta">
+              <span>2023 – 2024</span>
+              <span>Lab sessions · Sensor calibration</span>
+            </div>
+            <ul>
+              <li>Prepared and delivered lab sessions on RTD and transistor-based sensors calibration.</li>
+              <li>Hands-on with oscilloscope and impedance meter; supported students on instrumentation.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Projects</h2>
+
+          <div class="block">
+            <h3>sEMG Data Acquisition & Inference System</h3>
+            <div class="meta">
+              <span>Arduino · Lava-DL · Python</span>
+              <a class="link" href="https://github.com/Reaaaale/sEMG-inferentia-application" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+            <p>Real-time EMG acquisition and classification; ML + Spiking Neural Networks deployment for on-device inference.</p>
+          </div>
+
+          <div class="block">
+            <h3>8-Channel sEMG Acquisition (ADS1299 + ESP32)</h3>
+            <div class="meta">
+              <span>ESP32 · SPI · KLayout</span>
+              <a class="link" href="https://github.com/Reaaaale/emg-ads1299" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+            <p>Embedded system for EMG data acquisition and streaming; flexible armband design for electrode integration.</p>
+          </div>
+
+          <div class="block">
+            <h3>Wearable EEG with Tattoo Electrodes (Thesis)</h3>
+            <div class="meta"><span>EEG · Ultra-thin electrodes</span></div>
+            <p>Developed and validated a wearable EEG system using ultra-thin tattoo electrodes, achieving high skin conformability and reliable signal quality.</p>
+          </div>
+
+          <div class="block">
+            <h3>Flexible Sensors Characterization</h3>
+            <div class="meta"><span>Lab instrumentation · Data analysis</span></div>
+            <p>Characterized flexible sensors; experience with acquisition pipelines, analysis, and performance evaluation.</p>
+          </div>
+
+          <div class="block">
+            <h3>Personal Projects</h3>
+            <ul>
+              <li>Triage AI – ML model to predict emergency triage codes; backend API integration (Python, PyTorch, Flask).</li>
+              <li>Chords Scraper – API for automated scraping and processing of guitar tabs and metadata (Python, Requests, BeautifulSoup).</li>
+              <li>Pose Estimation Demo – Extract body keypoints and compute joint angles from video (OpenCV, MediaPipe).</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <div class="block">
+            <h3>Laurea Magistrale in Ingegneria Elettronica</h3>
+            <div class="meta"><span>Università di Cagliari</span><span>2023 – Present</span></div>
+          </div>
+          <div class="block">
+            <h3>Laurea in Ingegneria Biomedica</h3>
+            <div class="meta"><span>Università di Cagliari</span><span>2022</span></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
